@@ -6,3 +6,5 @@ This requires you to instal the Jython Music Environment in order to run it whic
 In order to use this program all you need to do is move the [midE.py] file and the [Midi Keyboard.png] file into the folder that you are writing your program in.
 
 More info is written in the [midE.py] file's comments on how to use it in place of the [midi.py] file in JEM.
+
+The testing file is just a simple display of how to use it.
